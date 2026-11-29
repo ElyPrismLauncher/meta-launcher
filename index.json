@@ -28,7 +28,7 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "f891ff878d53829230d7ac918953fa10672c3a1e768ff0b362de568015b59ad6",
+            "sha256": "f3f577ba082fabb18ce431809811ce7c31a985470949548114791dd953b57388",
             "uid": "net.adoptium.java"
         },
         {
@@ -38,22 +38,22 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "d24f1e3a69a493b0cb1d82bc28532df96fda6e1506fb08132a7e7a23ad414c9b",
+            "sha256": "f929d3265bda9c316ed339e25a2937e3ecc9df6365cff99470afb1ebe9a8bedd",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "450f8adcde0e02b7a40bd4235d3106a437890fa3a4636d37ce3f45cfd04a47b7",
+            "sha256": "17080748f990e68183dee952c1e7d95dfead3d8c0cb35959831fd75d060eafbb",
             "uid": "net.minecraft"
         },
         {
             "name": "Java Runtimes",
-            "sha256": "fc9defee70273f8681ac18bd056238c41a4b0fa9ac3cd9f19a93d4dd45d2ad69",
+            "sha256": "57044819c0e1ef9185c5fcf12c00d4ece88789c70e8065d79a5ca3d2f495960a",
             "uid": "net.minecraft.java"
         },
         {
             "name": "Forge",
-            "sha256": "643dbc2fee31667eb5eca4df88c5441790d2e3668279b661ad90fa92131f9ec0",
+            "sha256": "b89c3a1adb8e68981b0964e4c929c8a41bb2fa68e52213c9208a16d2e4e8f815",
             "uid": "net.minecraftforge"
         },
         {
@@ -68,7 +68,7 @@
         },
         {
             "name": "LWJGL 3",
-            "sha256": "ca30502f746ee3106115bc28c209d485e4b0ca3e0364a126bc0696fe02300781",
+            "sha256": "a786d7ea85ade1025956f07af97bf07f891d2db4fb0995e144675015c251252f",
             "uid": "org.lwjgl3"
         },
         {

@@ -3,7 +3,7 @@
     "packages": [
         {
             "name": "Ely.by Authlib",
-            "sha256": "65da191a0e274c76465a0837c0f1f68d7b71a0580498b764933d400cf1bd657a",
+            "sha256": "e455c9907b892d8354b9d2736404b0f1d57498f7a0b5cfabac34fbc73fbab2e7",
             "uid": "by.ely.authlib"
         },
         {
@@ -38,12 +38,12 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "f929d3265bda9c316ed339e25a2937e3ecc9df6365cff99470afb1ebe9a8bedd",
+            "sha256": "830b1430d811fd4cc3fc535e08e7ef687edc0b92a1205094d086962f2ece2eb4",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "17080748f990e68183dee952c1e7d95dfead3d8c0cb35959831fd75d060eafbb",
+            "sha256": "0213014f11caf6bb3dc3543f272748c7e6d0146de8d9a19e6a5d40d9b0366ce4",
             "uid": "net.minecraft"
         },
         {
@@ -68,7 +68,7 @@
         },
         {
             "name": "LWJGL 3",
-            "sha256": "a786d7ea85ade1025956f07af97bf07f891d2db4fb0995e144675015c251252f",
+            "sha256": "7ce7a149e55918cdc19a7b2c545fb7ce7bcdfb08c7caa544274663f38b547f02",
             "uid": "org.lwjgl3"
         },
         {

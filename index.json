@@ -38,12 +38,12 @@
         },
         {
             "name": "Intermediary Mappings",
-            "sha256": "830b1430d811fd4cc3fc535e08e7ef687edc0b92a1205094d086962f2ece2eb4",
+            "sha256": "1f7709e2ccac9288fac06f0814ed03e1216f94bc5556870819abe1b774c48830",
             "uid": "net.fabricmc.intermediary"
         },
         {
             "name": "Minecraft",
-            "sha256": "0213014f11caf6bb3dc3543f272748c7e6d0146de8d9a19e6a5d40d9b0366ce4",
+            "sha256": "eed0b81e6f19e7b2dd9ad58533be1cd5d493d5c1e28e3dbef78b091e0bc9ee28",
             "uid": "net.minecraft"
         },
         {
@@ -58,7 +58,7 @@
         },
         {
             "name": "NeoForge",
-            "sha256": "a2c901982f1530e3c4ad3110a7fbc66f80f4dc66ff765a0488a85fd3649a5ee2",
+            "sha256": "cb0a01495ec850ad3a0cb7693b2b3a6584b5a97e113dc569850e072a8bb16a1e",
             "uid": "net.neoforged"
         },
         {

@@ -10217,7 +10217,7 @@
                     "uid": "org.lwjgl"
                 }
             ],
-            "sha256": "c7895b1b09d2043479c1eb5cc37fa1bd5ba0c59ce4fec91890276d1195088968",
+            "sha256": "1c8d2a44539e9bf4f7fa5c7869ac9336890f331066ffe6970cfdc3c2efe4ff1c",
             "type": "snapshot",
             "version": "14w27b"
         },
@@ -10230,7 +10230,7 @@
                     "uid": "org.lwjgl"
                 }
             ],
-            "sha256": "f518c6754ad17066a502286a78a07582a817990df5183378289f5a1a73aa3a0e",
+            "sha256": "aa4dc5f796d44b442c83e63e0dcd9ffa2b29c506b201529b476f0a1da75a2ad5",
             "type": "snapshot",
             "version": "14w27a"
         },

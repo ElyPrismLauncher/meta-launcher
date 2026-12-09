@@ -18,7 +18,7 @@
         },
         {
             "name": "LiteLoader",
-            "sha256": "21ed39d05d19449287bb3dbc19fd395d4fa12aefb3f0fe1846e008f28e6e4d95",
+            "sha256": "a3a423b3e1931aaaf625be9ad478ace49d5f1a4a8ff6214bc35a8fbfd490ba57",
             "uid": "com.mumfrey.liteloader"
         },
         {
@@ -33,7 +33,7 @@
         },
         {
             "name": "Fabric Loader",
-            "sha256": "b89bcdfee262e17b554d1e16b4776e1b06ef5a9131e8003bb0cf24a1f535fdad",
+            "sha256": "b9e1af28d1575d6fa954a86648cf385ad40f5df0e0a1d2ec3eb74cfe8beb11f8",
             "uid": "net.fabricmc.fabric-loader"
         },
         {
@@ -43,7 +43,7 @@
         },
         {
             "name": "Minecraft",
-            "sha256": "50051315d8dc0210f35305f92bc5ce63b81b3f3230c5f3b1803a27fd4538b660",
+            "sha256": "0181b4ca1a3afd670ed6020b7e21aad67735556542c9387f5614927bd2880f1f",
             "uid": "net.minecraft"
         },
         {
@@ -53,12 +53,12 @@
         },
         {
             "name": "Forge",
-            "sha256": "5d1ea35c63063333cc683ef497ebef6de93ffbea7937424d12f550b591e94c5b",
+            "sha256": "d84cdbe39c7ace6157a96f288d2693d6165f040c4ca32176221d36ce973d7b0e",
             "uid": "net.minecraftforge"
         },
         {
             "name": "NeoForge",
-            "sha256": "6e821c4374b9695f7e2fed9bf080c5a166ac6921b6abe58e7d1aa74dd42a7deb",
+            "sha256": "7779ff50926a6e9ab137aed82d2958ebde29277914a560401f889c5f21d3a4bd",
             "uid": "net.neoforged"
         },
         {
@@ -73,7 +73,7 @@
         },
         {
             "name": "Quilt Loader",
-            "sha256": "22c8698cdf5f5eb4e886603bc9c06c82d445eea90dfa25f8e14d66935a832a87",
+            "sha256": "da7836d3133120c078987c5503213fe5379a9a68c5ed96b329f4ec9414621560",
             "uid": "org.quiltmc.quilt-loader"
         }
     ]

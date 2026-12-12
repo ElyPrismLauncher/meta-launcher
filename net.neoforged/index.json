@@ -19,6 +19,87 @@
                 }
             ],
             "recommended": false,
+            "releaseTime": "2026-12-12T17:18:42.311206+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "1d7e77ee07b15ff75d130e6b48bcb325e5c1a3ea37a2ee9d992ac73f549472db",
+            "type": "beta",
+            "version": "26.4.0.24-beta"
+        },
+        {
+            "conflicts": [
+                {
+                    "uid": "net.minecraftforge"
+                },
+                {
+                    "uid": "net.fabricmc.fabric-loader"
+                },
+                {
+                    "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.mumfrey.liteloader"
+                }
+            ],
+            "recommended": false,
+            "releaseTime": "2026-12-12T16:28:43.977811+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "67089f9a0c991bc14fe017d42ce9956de5385942d231eba9722009fe2a3e1817",
+            "type": "beta",
+            "version": "26.4.0.23-beta"
+        },
+        {
+            "conflicts": [
+                {
+                    "uid": "net.minecraftforge"
+                },
+                {
+                    "uid": "net.fabricmc.fabric-loader"
+                },
+                {
+                    "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.mumfrey.liteloader"
+                }
+            ],
+            "recommended": false,
+            "releaseTime": "2026-12-12T16:24:50.366450+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "d785b386542361caffe05da3487bea5bd2747eb7c1ba441b826d366a3158ee62",
+            "type": "beta",
+            "version": "26.4.0.22-beta"
+        },
+        {
+            "conflicts": [
+                {
+                    "uid": "net.minecraftforge"
+                },
+                {
+                    "uid": "net.fabricmc.fabric-loader"
+                },
+                {
+                    "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.mumfrey.liteloader"
+                }
+            ],
+            "recommended": false,
             "releaseTime": "2026-12-11T20:55:23.555539+00:00",
             "requires": [
                 {
